@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: arial,sans-serif;
+    background-color:#f3f6fb;
+    color:#243247;
+}
+header {
+    background-color: #173b68;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+header h1 {
+    margin-bottom: 10px;
+}
+.welcome {
+    text-align: center;
+    margin: 50px 20px 30px;
+}
+.welcome h2 {
+    margin-bottom: 12px;
+    font-size: 28px;
+}
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px;
+    rgba(0,0,0,0.1);
+}
+.card h2 {
+    margin-bottom: 20px;
+}
+.card p {
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+button {
+    background-color: #1765a8;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+button:hover {
+    background-color: #104675;
+}
+.result {
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+}
+footer {
+    background-color: #173b68;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+#studentId {
+    width: 100%;
+    padding: 10px;
+    margin: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+qrcode {
+    display: flex;
+    justify-content: center;
+    margin: 18px auto;
+}
+#qrcode img'
+#qrcode canvas {
+    margin: auto;
+}
+#qrMessage {
+margin-top: 10px;
+font-size: 14px;
+}
+#qrcode {
+    margin-top: 25px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relatives;
+    clear: both;
+}
+#qrcode canvas,
+#qrcode img {
+    display: block;
+    width: 250px !important;
+    height: 250px !important;
+}
+button {
+    position: static !important;
+    transform: none !important;
+    display: block;
+    margin: 15px auto;
+}

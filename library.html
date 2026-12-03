@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Smart Library</title>
+<link rel="stylesheet" href="m1style.css">
+</head>
+<body>
+<header>
+<h1>Smart Library</h1>
+<p>Digital Campus Assistant</p>
+</header>
+<main>
+<section class="welcome">
+<h2>welcome to Smart Library!</h2>
+<p>Manage your library activties easily.</p>
+</section>
+<section class="services">
+<div class="card">
+<h2>student QR code generator</h2>
+<p>enter a sample student iD:</p>
+<input type="text"
+id="studentId"
+value="CO26OB1021"
+placeholder="Enter student ID">
+<button onclick="generateQR()">generate QR code</button>
+<div id="qrcode"></div>
+<p id="qrMessage">Your QR code will appear here.</p>
+</div>
+</section>
+<section class="scanner-section">
+    <h2>Student QR Code Scanner</h2>
+    <button id="startScanner">Start Camera Scanner</button>
+    <div id="reader"></div>
+    <p id="scan-result">
+        Waiting for QR Code scan...
+    </p>
+</section>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js">S</script>
+<script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+<script src="m1script.js"></script>
+</body>
+</html>
